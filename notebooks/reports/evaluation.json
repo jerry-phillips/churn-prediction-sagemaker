@@ -1,0 +1,34 @@
+{
+  "binary_classification_metrics": {
+    "auc": {
+      "value": 0.9777172941379967,
+      "standard_deviation": "NaN"
+    },
+    "accuracy": {
+      "value": 0.9579540528825314,
+      "standard_deviation": "NaN"
+    },
+    "precision": {
+      "value": 0.9667827484596839,
+      "standard_deviation": "NaN"
+    },
+    "recall": {
+      "value": 0.9809730905137266,
+      "standard_deviation": "NaN"
+    },
+    "f1": {
+      "value": 0.9738262277388019,
+      "standard_deviation": "NaN"
+    },
+    "confusion_matrix": [
+      [
+        811,
+        124
+      ],
+      [
+        70,
+        3609
+      ]
+    ]
+  }
+}
